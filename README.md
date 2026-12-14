@@ -28,4 +28,4 @@ The public data starts after parsing the original 1.54 GB ZIP. I left out the fu
 
 ### Sources and tools
 
-Louis Stark, CS/MATH 215, Fall 2026. Data from my GD AI project, including Geometry Dash editor records, tokenizer reports, training logs and saved generations. The notebook documents the analysis and links to [Bray–Curtis similarity](https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.braycurtis.html), pandas and Numba. ChatGPT/Codex assisted with code, testing, visualizations, writing, the interactive page and presentation.
+Louis Stark, CS/MATH 215, Fall 2026. Data from my GD AI project, including Geometry Dash editor records, tokenizer reports, training logs and saved generations. The notebook documents the analysis and links to [Bray–Curtis similarity](https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.distance.braycurtis.html), pandas and Numba. Codex assisted with code, testing, visualizations, writing, the interactive page and presentation.
